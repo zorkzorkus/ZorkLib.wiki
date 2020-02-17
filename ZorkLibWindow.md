@@ -1,5 +1,5 @@
 ### `bool  IsKeyDown(UINT32 key)`
-Returns true if the **key** corresponding to [Virtual Key Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) is currently pressed down.
+Returns _true _if the **key** corresponding to [Virtual Key Codes](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) is currently pressed down.
 
 ### `Bitmap LoadBitmap(std::wstring filePath, DirectXAccess* pDirectX)`
 Loads a bitmap from the absolute or relative **filePath**, the resource is bound to the **DirectX-RenderContext** and cannot be shared with other render targets.
