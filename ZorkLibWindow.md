@@ -21,7 +21,7 @@ Draws the outline of a rectangle.
 |**float strokeWidth**|The thickness of the outline. If window-size and renderer-size match, the default is 1 pixel.
 
 ### `void  DrawRectangleOuter(Rectangle  rect, Color  color, float  angle = 0.f, float  strokeWidth = 1.f)`
-See [DrawRectangle](#DrawRectangle). This function draws the inline growing towards the outside of the rectangle
+See [DrawRectangle](#DrawRectangle). This function draws the outline growing towards the outside of the rectangle
 
 ### `void  DrawRectangleInner(Rectangle  rect, Color  color, float  angle = 0.f, float  strokeWidth = 1.f)`
-See [DrawRectangle](#DrawRectangle). This function draws the inline growing towards the inside of the rectangle.
+See [DrawRectangle](#DrawRectangle). This function draws the outline growing towards the inside of the rectangle.
