@@ -1,4 +1,4 @@
-Documentation:
+Documentation is WIP and will take eons since I dislike Markdown :(
 
 [ZorkLibException](https://github.com/zorkzorkus/ZorkLib/wiki/ZorkLibException)  
 [ZorkLibWindow](https://github.com/zorkzorkus/ZorkLib/wiki/ZorkLibWindow)  
